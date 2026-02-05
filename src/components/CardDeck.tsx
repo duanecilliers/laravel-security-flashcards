@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback, useRef } from 'react';
+import { useState, useEffect, useCallback, useRef } from 'react';
 import { FlashCard } from './FlashCard';
 import { EpisodeFilter } from './EpisodeFilter';
 import { Stats } from './Stats';
